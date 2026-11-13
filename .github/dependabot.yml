@@ -1,0 +1,29 @@
+version: 2
+updates:
+  - package-ecosystem: gomod
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      go-minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: gomod
+    directory: /ratelimit/redislimit/redistest
+    schedule:
+      interval: weekly
+  - package-ecosystem: gomod
+    directory: /postgres
+    schedule:
+      interval: weekly
+  - package-ecosystem: gomod
+    directory: /examples/demo
+    schedule:
+      interval: weekly
+  - package-ecosystem: docker-compose
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
