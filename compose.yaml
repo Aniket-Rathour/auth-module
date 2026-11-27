@@ -4,7 +4,7 @@
 # Works with `docker compose` and `podman compose`.
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_USER: auth
       POSTGRES_PASSWORD: authdev
