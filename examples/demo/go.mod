@@ -6,7 +6,7 @@ require (
 	github.com/Aniket-Rathour/auth-module v0.0.0
 	github.com/Aniket-Rathour/auth-module/postgres v0.0.0
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.1
 )
 
 require (
